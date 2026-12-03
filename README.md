@@ -99,25 +99,6 @@ Each sheet keeps the original figure number and survey question as a header, so 
 
 ---
 
-## Dashboard Pages
-
-The Power BI report (`CHNA.pbix`) has six pages linked by a page navigator:
-
-| Page | Visuals |
-|---|---|
-| **Health Needs** | Top 5 health needs: Community Survey (bar) vs. Key Leaders (column); Health literacy (pie) |
-| **Social Needs** | Top 5 social needs: Community Survey vs. Key Leaders; Key Leader view of how community health changed over the last 3 years |
-| **Barriers** | Barriers to better health: Key Leaders vs. Community Survey (funnel charts) |
-| **KL vs CS** | Participant counts per data source; groups that need more help; cross-source priority matrix |
-| **Insurance & Access** *(tab named "To-do")* | Health insurance coverage; insurance sign-up; ability to use mobile apps; ranked table of assistance needed |
-| **Demographics** | Community Survey respondents by race, ethnicity, gender and age |
-
-<!-- Add dashboard screenshots here, e.g.:
-![Health Needs page](images/health_needs.png)
--->
-
----
-
 ## Key Findings
 
 **Top health needs**
